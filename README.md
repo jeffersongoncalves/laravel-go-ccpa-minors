@@ -2,6 +2,10 @@
 
 # Laravel Go CCPA Minors
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-ccpa-minors?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-minors/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-ccpa-minors/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-ccpa-minors/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-ccpa-minors?style=flat-square)](LICENSE.md)
+
 CCPA/CPRA minors (Cal. Civ. Code §1798.120(c)) for [Laravel for Go](https://go.laravel.com): keep the age from age checks that expire (never the document or birth date), never sell or share the personal information of a consumer under 16 without an opt-in (from the consumer at 13 to 15, from a verified parent or guardian under 13), optionally treat users with no age result as under 13, and guard routes with `EnsureVerifiedAdult`.
 
 Go port of [jeffersongoncalves/laravel-ccpa-minors](https://github.com/jeffersongoncalves/laravel-ccpa-minors).
